@@ -5,17 +5,11 @@ A responsive and interactive Tic Tac Toe Game built using HTML, CSS, and JavaScr
 ## Features
 
 1. Two-Player Gameplay: Play with two players (O and X).
-
 2. Winner Detection: Automatically detects the winner based on winning patterns.
-
 3. Draw Detection: Detects when the game ends in a draw.
-
 4. New Game: Start a fresh game after winning or drawing.
-
 5. Reset Game: Reset the current game at any time.
-
 6. Responsive Design: Works across mobile, tablet, laptop, and desktop screens.
-
 7. Interactive UI: Simple and user-friendly interface.
 
 ## Technologies Used
